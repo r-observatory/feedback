@@ -1,6 +1,6 @@
 # R Observatory feedback
 
-Public feedback and issue tracker for [R Observatory](https://r-observatory.thecoatlessprofessor.com/), which tracks what is happening on CRAN and Bioconductor: the incoming queue, package changes, download trends across every major channel, code metrics, test coverage, and metadata.
+Public feedback and issue tracker for [R Observatory](https://observe.rstats.dev/), which tracks what is happening on CRAN and Bioconductor: the incoming queue, package changes, downloads from eight channels, code metrics, test coverage, and metadata.
 
 The site's source is not public, so this is where everything about R Observatory is tracked: the site, the data, and the pipelines behind them.
 
@@ -17,6 +17,6 @@ Security vulnerabilities do not belong in a public tracker. Email support@caffei
 
 ## Links
 
-- [R Observatory](https://r-observatory.thecoatlessprofessor.com/)
+- [R Observatory](https://observe.rstats.dev/)
 - [The pipelines](https://github.com/r-observatory), one repo per data source
 - [The published database](https://github.com/r-observatory/data), if you want the numbers themselves

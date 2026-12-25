@@ -20,7 +20,7 @@ body:
     attributes:
       label: Page URL
       description: Where you saw it.
-      placeholder: "https://r-observatory.thecoatlessprofessor.com/packages/ggplot2/"
+      placeholder: "https://observe.rstats.dev/cran/ggplot2"
     validations:
       required: true
   - type: textarea
