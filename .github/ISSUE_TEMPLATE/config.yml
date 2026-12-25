@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: R Observatory
-    url: https://r-observatory.thecoatlessprofessor.com/
+    url: https://observe.rstats.dev/
     about: The site itself.
   - name: Email support
     url: mailto:support@caffeinatedmath.com
